@@ -1,6 +1,7 @@
-# PERF_DualPerfectComputation 0.1.0-rc.1
+# PERF_DualPerfectComputation
 
-Local candidate for the HAP SLnZ1p functions. Derived from
+Computes the well-rounded dual complex, its cellular boundaries
+and cycle liftings for use with the HAP package for GAP.
 https://github.com/fred1728/polyhedral_common at the revisions in REVISIONS.
 The source selection targets Linux with GCC. Requires a C++20 compiler,
 CMake 3.18+, Make, Git, Eigen3, GMP with C++ support and Boost Serialization
